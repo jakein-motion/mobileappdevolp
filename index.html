@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Favorites App - Home</title>
+
+  <!-- jQuery Mobile (CDN) -->
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+  <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+  <style>
+    .logo-wrap { text-align: center; padding: 10px 0; }
+    .logo {
+      width: 140px; max-width: 60%;
+      display: inline-block;
+    }
+    .tagline { text-align: center; margin-top: 0; }
+    .btn-group { margin-top: 15px; }
+  </style>
+</head>
+
+<body>
+  <!-- ONE PAGE (Home/Main Page) -->
+  <div data-role="page" id="home">
+
+    <!-- HEADER -->
+    <div data-role="header" data-position="fixed">
+      <h1>My Favorites</h1>
+    </div>
+
+    <!-- CONTENT -->
+    <div role="main" class="ui-content">
+
+      <!-- LOGO SECTION -->
+      <div class="logo-wrap">
+        <!-- Option A: Use a real image file named logo.png in the same folder -->
+        <!-- <img class="logo" src="logo.png" alt="App Logo"> -->
+
+        <!-- Option B: No image yet? Use text as a placeholder “logo” -->
+        <h2 style="margin-bottom: 0;">★ My Favorites ★</h2>
+      </div>
+
+      <p class="tagline">
+        Welcome! This is the home page for my jQuery Mobile application. Use the buttons below to explore different
+        sections of my favorites list.
+      </p>
+
+      <p>
+        This project is being built for SD140/CEN1400. Right now this is a simple home page with a header, logo area,
+        content area, and footer. More pages and features can be added later.
+      </p>
+
+      <!-- AT LEAST 6 BUTTONS / SECTIONS -->
+      <div class="btn-group">
+        <a href="#" class="ui-btn ui-corner-all ui-shadow">Favorite Movies</a>
+        <a href="#" class="ui-btn ui-corner-all ui-shadow">Favorite Games</a>
+        <a href="#" class="ui-btn ui-corner-all ui-shadow">Favorite Music</a>
+        <a href="#" class="ui-btn ui-corner-all ui-shadow">Favorite Restaurants</a>
+        <a href="#" class="ui-btn ui-corner-all ui-shadow">Favorite Cars</a>
+        <a href="#" class="ui-btn ui-corner-all ui-shadow">About This App</a>
+      </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div data-role="footer" data-position="fixed">
+      <h4>&copy; 2026 YOUR NAME. All rights reserved.</h4>
+    </div>
+
+  </div>
+</body>
+</html>

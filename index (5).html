@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Module 05 Activity - Themed Sample App</title>
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+  <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+  <style>
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    /* Custom theme styling applied to Sample_App */
+    .ui-page{
+      background: #f5f8fc;
+    }
+    .ui-header, .ui-footer{
+      background: #234b7a !important;
+      border-color: #1a3658 !important;
+      color: #ffffff !important;
+      text-shadow: none !important;
+    }
+    .ui-header .ui-title, .ui-footer h4{
+      color: #ffffff !important;
+      text-shadow: none !important;
+    }
+    .ui-btn{
+      background: #4c8fd1 !important;
+      border-color: #35679a !important;
+      color: #ffffff !important;
+      text-shadow: none !important;
+      border-radius: 10px !important;
+    }
+    .ui-btn:hover{
+      background: #3d79b3 !important;
+    }
+    .ui-content{
+      background: #ffffff;
+      margin: 10px;
+      border-radius: 14px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.08);
+      padding: 18px !important;
+    }
+    .hero-box{
+      background: linear-gradient(135deg, #dcecff, #f8fbff);
+      border-left: 6px solid #4c8fd1;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .feature-list li{
+      margin-bottom: 6px;
+    }
+    .ui-navbar .ui-btn{
+      background: #2f5f97 !important;
+      border-color: #254b77 !important;
+      border-radius: 0 !important;
+    }
+    .accent{
+      color: #234b7a;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<div data-role="page" id="home">
+  <div data-role="header">
+    <h1>Themed Sample App</h1>
+    <div data-role="navbar">
+      <ul>
+        <li><a href="#home" class="ui-btn-active">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div role="main" class="ui-content">
+    <div class="hero-box">
+      <h2>Module 05 Activity</h2>
+      <p>This copy of the Sample App has a <span class="accent">custom theme</span> applied using colors, button styling, and updated page sections.</p>
+    </div>
+
+    <p>This page demonstrates a themed jQuery Mobile application with:</p>
+    <ul class="feature-list" data-role="listview" data-inset="true">
+      <li>Customized header and footer colors</li>
+      <li>Styled buttons and navigation</li>
+      <li>Updated content containers</li>
+      <li>A consistent visual theme throughout the app</li>
+    </ul>
+
+    <a href="#features" class="ui-btn ui-corner-all">View Features</a>
+  </div>
+
+  <div data-role="footer" data-position="fixed">
+    <h4>Jacob Molitor - SD140 Module 05</h4>
+  </div>
+</div>
+
+<div data-role="page" id="features">
+  <div data-role="header">
+    <h1>App Features</h1>
+  </div>
+
+  <div role="main" class="ui-content">
+    <h3>Theme Updates</h3>
+    <ol data-role="listview" data-inset="true">
+      <li>Applied a custom color palette</li>
+      <li>Styled navigation and buttons</li>
+      <li>Added a highlighted intro section</li>
+      <li>Kept the layout simple and mobile friendly</li>
+    </ol>
+
+    <p>The theme gives the sample application a more polished and consistent appearance while keeping the original app structure easy to use.</p>
+
+    <a href="#contact" class="ui-btn">Go to Contact</a>
+    <a href="#home" class="ui-btn ui-btn-inline">Back Home</a>
+  </div>
+
+  <div data-role="footer" data-position="fixed">
+    <h4>Custom Theme Applied</h4>
+  </div>
+</div>
+
+<div data-role="page" id="contact">
+  <div data-role="header">
+    <h1>Contact</h1>
+  </div>
+
+  <div role="main" class="ui-content">
+    <p><strong>Student:</strong> Jacob Molitor</p>
+    <p><strong>Course:</strong> SD140/CEN1400 Mobile Application Development</p>
+    <p><strong>Assignment:</strong> Module 05 Activity - Attaching a Theme to an Existing Application</p>
+
+    <form>
+      <label for="fullname">Name:</label>
+      <input type="text" id="fullname" placeholder="Enter your name">
+
+      <label for="message">Message:</label>
+      <textarea id="message" placeholder="Type a message"></textarea>
+
+      <input type="submit" value="Submit">
+    </form>
+
+    <a href="#home" class="ui-btn">Return to Home</a>
+  </div>
+
+  <div data-role="footer" data-position="fixed">
+    <h4>sotd.us / jacobmolitor / activity / module05</h4>
+  </div>
+</div>
+
+</body>
+</html>
